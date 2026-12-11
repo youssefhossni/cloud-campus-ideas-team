@@ -8,7 +8,7 @@ No application, code, database or cloud deployment is included.
 
 ## Problem
 
-_To be added – Issue #1_
+Students receive lecture slides, labs and assignments through many different channels, such as messaging groups, emails and personal drives. Files are easily lost, duplicated or out of date. Students are not always sure which version is the latest. Instructors also waste time re-sending files to students who missed them.
 
 ## Proposed Idea
 
