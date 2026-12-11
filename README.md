@@ -24,8 +24,10 @@ Students receive lecture slides, labs and assignments through many different cha
 - **Department / IT staff** who manage course folders and access rights.
 
 ## Benefits
+- **Easy access:** materials are available anytime and from any device.
+- **One trusted version:** fewer lost, duplicated or outdated files.
+- **Time saving:** instructors upload once instead of re-sending files again and again.
 
-_To be added – Issue #3_
 
 ## Team
 
