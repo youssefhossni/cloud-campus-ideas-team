@@ -1,5 +1,4 @@
-# cloud-campus-ideas-team
-A student idea for sharing course materials through a cloud service (GitHub practice project).
+
 # Cloud Course Materials Hub
 
 A simple cloud-service idea for sharing course materials at university.
