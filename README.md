@@ -11,11 +11,17 @@ Students receive lecture slides, labs and assignments through many different cha
 
 ## Proposed Idea
 
-_To be added – Issue #2_
+- One shared cloud storage space where every course has its own folder (lectures, labs, assignments).
+- Instructors upload each file once; students open it from any device using their university login.
+- Every file shows its upload date and version, so students always know which one is the latest.
+- Students receive a short notification when new material is added to their course.
+- Access is limited to the instructors and the students enrolled in that course.
 
 ## Target Users
 
-_To be added – Issue #2_
+- **Students** who need quick and reliable access to course materials.
+- **Instructors and teaching assistants** who publish and update materials.
+- **Department / IT staff** who manage course folders and access rights.
 
 ## Benefits
 
